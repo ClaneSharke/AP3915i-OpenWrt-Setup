@@ -63,7 +63,7 @@ channel as far apart as possible.
 | 1 | Offline checks | Verifies the bundled OpenWrt images against pinned SHA-256 fingerprints |
 | 2 | Prepare the cable adapter | Temporary 192.168.1.2 address and firewall rules on the wired adapter only (undone afterwards) |
 | 3 | Find the AP | Listens for the AP's address request; identifies it by MAC address |
-| 4 | Start helper services | DHCP (answers only that MAC, 192.168.1.11) and TFTP (boot image) |
+| 4 | Start the helper services | DHCP (answers only that MAC, 192.168.1.11) and TFTP (boot image) |
 | 5 | Detect the AP's state | Extreme firmware, OpenWrt in RAM or installed OpenWrt - and resumes from there |
 | 6 | Verify the device | Model, MAC, flash layout and boot commands |
 | 7 | Back up the flash | All 10 flash sections plus the unit's own Extreme image, with checksums |

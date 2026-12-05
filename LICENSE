@@ -1,0 +1,34 @@
+AP3915i OpenWrt Setup - Licence Agreement
+Copyright (c) 2026 Shane Clarke. All rights reserved.
+
+1. Free use. You may download, install and run the released AP3915i OpenWrt Setup application
+   ("the Software") free of charge, for personal or business use, to set up your own access points.
+
+2. Restrictions. Except as expressly allowed by applicable law, you may not:
+   a) copy, modify, adapt, translate or create derivative works of the Software or any part of it;
+   b) decompile, disassemble, extract or reverse engineer the Software or its source code;
+   c) use the Software's source code, or any part of it, in any other product or project;
+   d) sell, rent, lease, sublicense, redistribute or publish the Software or any part of it.
+      To share it, give people the link to the official download page:
+      https://github.com/ClaneSharke/AP3915i-OpenWrt-Setup/releases
+
+3. Third-party components. The Software includes third-party components (OpenWrt firmware images,
+   Python, paramiko and others) listed in NOTICE.md. Each is licensed under its own terms, which this
+   agreement does not restrict; nothing here limits the rights those licences give you.
+
+4. Ownership. The Software is licensed, not sold. All rights not expressly granted are reserved by
+   the copyright holder.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. Replacing a device's firmware can void its warranty and can make it unusable; you
+   use the Software at your own risk.
+
+6. Limitation of liability. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, INCLUDING DAMAGE TO OR LOSS OF USE OF ANY DEVICE, ARISING FROM OR IN CONNECTION WITH THE
+   SOFTWARE OR ITS USE.
+
+7. Not affiliated. This project is not affiliated with, endorsed by or supported by Extreme Networks
+   or the OpenWrt project.
+
+Contact: swclarke@gmail.com

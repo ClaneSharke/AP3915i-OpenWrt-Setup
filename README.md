@@ -43,7 +43,7 @@ Check the file's SHA-256 against the release's `SHA256SUMS.txt`, then choose **M
 2. **Connect it** directly to the PC: AP port **LAN1 / GE1** - *not* the Console port (on the AP3915i the
    Console port is usually the yellow one). With a PoE injector: PC to *Data/LAN*, AP to *PoE/Out*.
 3. **Run `AP3915i Setup.exe`** and allow it to run as administrator.
-4. Fill in the device name, admin password, Wi-Fi name(s), Wi-Fi password and channels. New settings start
+4. Fill in the device name, admin password, Wi-Fi name(s), Wi-Fi password, channels and country. New settings start
    with OpenWrt's default Wi-Fi name **OpenWrt**. OpenWrt has no default Wi-Fi or admin password, so enter
    your own (Wi-Fi 8-63 characters, admin 8-128).
    Leave *AP MAC* and *AP's current password* blank.
@@ -73,7 +73,7 @@ channel as far apart as possible.
 | 10 | Install OpenWrt | Writes OpenWrt 25.12.6 to the primary flash slot (second slot is never written) |
 | 11 | Switch to start from flash | Verifies the flash, clears Extreme's watchdog values, sets flash boot last |
 | 12 | Confirm it starts on its own | OpenWrt boots from flash without the PC |
-| 13 | Apply your settings | Name, passwords, Wi-Fi, channels, DHCP client; checks both radios |
+| 13 | Apply your settings | Name, passwords, Wi-Fi, channels, country and time zone, DHCP client; checks both radios |
 | 14 | Final check | Restart, then login, radios and DHCP verified |
 | 15 | Clean up | Helper services stopped, adapter changes undone; backups and report kept |
 

@@ -4,7 +4,7 @@ A Windows app that converts an **Extreme Networks AP3915i** access point from it
 **OpenWrt 25.12.6** and sets it up as a Wi-Fi access point, unattended, in about 15 minutes.
 
 - One click: **Start setup**. A step bar shows all 15 steps; hover over a step for its full description.
-- Light or dark: tick **Dark mode** at the top right to change the window's colours. Nothing on the AP or the PC changes.
+- Light or dark: the window opens in dark mode. Untick **Dark mode** at the top right for the light look. Nothing on the AP or the PC changes.
 - Safe by design: every AP is **backed up first**, and the AP's own Extreme firmware is **test-started from
   the PC before anything is written**, so the unit can always be recovered.
 - Resumable: a run that stops (power cut, cable pulled, Stop button) continues from wherever the AP is.
